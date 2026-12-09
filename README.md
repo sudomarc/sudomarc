@@ -32,7 +32,6 @@
 | [**Vibe Coding Instructions**](https://github.com/sudomarc/vibe-coding-instructions) | A repository-native engineering workflow for planning, implementation, security review, testing, and evidence-based verification. |
 | [**Thread Bot**](https://github.com/sudomarc/thread-bot) | An automated, source-grounded content workflow with deduplication, quality checks, scheduled runs, and reporting. |
 | [**Handshake**](https://github.com/sudomarc/handshake) | An Android-first prototype exploring trusted-contact workflows and advisory analysis of potentially coercive messages. |
-| [**myportfolio**](https://github.com/sudomarc/myportfolio) | A static portfolio documenting selected web work, project context, implementation decisions, and limitations. |
 
 These projects have different levels of maturity. Research experiments, prototypes, demonstrations, and implemented features are documented as such; they should not be read as claims of production readiness.
 
