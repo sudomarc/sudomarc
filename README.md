@@ -9,7 +9,9 @@
 <p><strong>Software Engineer · AI &amp; Systems</strong></p>
 <p>I build software across AI, systems, developer tooling, automation, and web products.</p>
 <p>My work focuses on understanding how systems behave, connecting technologies into useful tools, and validating what actually works.</p>
-<p><a href="https://myportfolio-weld-three-35.vercel.app/">Portfolio and project case studies</a></p>
+<p><strong>Project requests and collaborations</strong></p>
+<p>I’m behind <a href="https://carbone.page.gd/">Carbone</a>. If you want a project built, improved, or managed, start there: Carbone is the entry point for project requests and the place where I organize and manage the work. Please use Carbone for project inquiries instead of opening a GitHub issue.</p>
+<p><a href="https://carbone.page.gd/">Submit a project request via Carbone</a> · <a href="https://myportfolio-weld-three-35.vercel.app/">Portfolio and project case studies</a></p>
 
 <p>
   <a href="#featured-projects">Featured projects</a> ·
@@ -39,6 +41,7 @@ These projects have different levels of maturity. Research experiments, prototyp
 
 | Project | Public site | Source |
 |---|---|---|
+| **Carbone** — project requests and management | [Submit a project request](https://carbone.page.gd/) | — |
 | **Sudomarc portfolio** | [Open site](https://myportfolio-weld-three-35.vercel.app/) | [myportfolio](https://github.com/sudomarc/myportfolio) |
 | **Interact Club Conakry** | [Open site](https://interact-conakry.vercel.app/) | [Interact-Conakry](https://github.com/sudomarc/Interact-Conakry) |
 | **CrazyCook** — restaurant template demo | [Open demo](https://sudomarc.github.io/CrazyCook/) | [CrazyCook](https://github.com/sudomarc/CrazyCook) |
