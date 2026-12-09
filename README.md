@@ -1,23 +1,12 @@
 <div align="center">
 
-<h1>sudomarc</h1>
+# sudomarc
 
-[![Committers.top](https://user-badge.committers.top/guinea_private/sudomarc.svg)](https://user-badge.committers.top/guinea_private/sudomarc)
-[![DevImpact Score](https://img.shields.io/badge/DevImpact_Score-31.0-orange?style=flat-square&logo=github)](https://devimpact.osamamabkhot.dev/user/sudomarc)
-[![sudomarc on GitRanks: profile](https://gitranks.com/badge/user/sudomarc/profile-card.svg)](https://gitranks.com/profile/sudomarc)
+### Software Engineer · AI & Systems
 
-<p><strong>Software Engineer · AI &amp; Systems</strong></p>
-<p>I build software across AI, systems, developer tooling, automation, and web products.</p>
-<p>My work focuses on understanding how systems behave, connecting technologies into useful tools, and validating what actually works.</p>
-<p><strong>Project requests and collaborations</strong></p>
-<p>I’m behind <a href="https://carbone.page.gd/">Carbone</a>. If you want a project built, improved, or managed, start there: Carbone is the entry point for project requests and the place where I organize and manage the work. Please use Carbone for project inquiries instead of opening a GitHub issue.</p>
-<p><a href="https://carbone.page.gd/">Submit a project request via Carbone</a> · </p>
+I build software across AI agents, Linux systems, developer tooling, automation, and web/mobile products.
 
-<p>
-  <a href="#featured-projects">Featured projects</a> ·
-  <a href="#areas-of-work">Areas of work</a> ·
-  <a href="#engineering-principles">Engineering principles</a>
-</p>
+[Project inquiries: Carbone](https://carbone.page.gd/) · [GitHub repositories](https://github.com/sudomarc?tab=repositories)
 
 </div>
 
@@ -25,47 +14,62 @@
 
 ## Featured projects
 
-| Project | What it explores |
-|---|---|
-| [**CHAD**](https://github.com/sudomarc/CHAD) | An AI application/runtime project with conversation handling, model integration, persistence, and a CLI. |
-| [**NETWATCH**](https://github.com/sudomarc/NETWATCH) | Linux network visibility and authorized administration tooling, including discovery, diagnostics, traffic management, and structured exports. |
-| [**Vibe Coding Instructions**](https://github.com/sudomarc/vibe-coding-instructions) | A repository-native engineering workflow for planning, implementation, security review, testing, and evidence-based verification. |
-| [**Thread Bot**](https://github.com/sudomarc/thread-bot) | An automated, source-grounded content workflow with deduplication, quality checks, scheduled runs, and reporting. |
-| [**Handshake**](https://github.com/sudomarc/handshake) | An Android-first prototype exploring trusted-contact workflows and advisory analysis of potentially coercive messages. |
-
-These projects have different levels of maturity. Research experiments, prototypes, demonstrations, and implemented features are documented as such; they should not be read as claims of production readiness.
-
-## Public websites and demos
-
-| Project | Public site | Source |
+| Project | What it does | Status |
 |---|---|---|
-| **Carbone** — project requests and management | [Submit a project request](https://carbone.page.gd/) | — |
-| **Interact Club Conakry** | [Open site](https://interact-conakry.vercel.app/) | [Interact-Conakry](https://github.com/sudomarc/Interact-Conakry) |
-| **CrazyCook** — restaurant template demo | [Open demo](https://sudomarc.github.io/CrazyCook/) | [CrazyCook](https://github.com/sudomarc/CrazyCook) |
-| **Carbone Notes** — editorial blog | [Read the blog](https://sudomarc.github.io/carbone-blog/) | [carbone-blog](https://github.com/sudomarc/carbone-blog) |
-| **BamanaShop** — storefront demo; purchases are not enabled | [Open demo](https://sudomarc.github.io/BamanaShop/) | [BamanaShop](https://github.com/sudomarc/BamanaShop) |
-| **Nova Web** — agency website codebase | — | [nova-web](https://github.com/sudomarc/nova-web) |
+| [**UNIVIA**](https://github.com/sudomarc/UNIVIA) | Multi-institution university platform combining a web application, attendance-scanner PWA, mobile app, and Supabase/PostgreSQL backend. It targets academic and administrative workflows. | Active development; modules have different levels of maturity. |
+| [**CHAD**](https://github.com/sudomarc/CHAD) | Local-first software engineering agent for working inside local repositories, with a terminal UI, provider-neutral model gateway, repository tools, and security controls. | Active development; runtime integration is in progress. |
+| [**NETWATCH NG**](https://github.com/sudomarc/NETWATCH) | Linux TUI for network visibility and authorized administration: device discovery, gateway diagnostics, Wi-Fi inventory, firewall rules, traffic policing, and exports. | Python-based tool; see the repository for supported features and requirements. |
+| [**BamanaShop**](https://github.com/sudomarc/BamanaShop) | Marketplace project for Guinea, with customer and seller/courier mobile apps, an internal admin dashboard, shared TypeScript packages, and Supabase/PostgreSQL. | Active development; not presented as a live marketplace. |
+| [**Vibe Coding Instructions**](https://github.com/sudomarc/vibe-coding-instructions) | Portable governance framework for AI coding agents: repository instructions, specialist skills, security practices, planning, and evidence-based verification. | Maintained framework. |
+| [**OpenCode Agent Hub**](https://github.com/sudomarc/opencode-agent-hub) | Windows desktop application for supervising OpenCode agents, managing dedicated sessions and missions, coordinating inter-agent messages, and storing local history. | Implemented capabilities are documented in the repository; MCP tool exposure is not implemented in this version. |
+| [**Thread Bot**](https://github.com/sudomarc/thread-bot) | Automated social-content workflow using current sources, deduplication, scheduled strategy, factuality checks, quality scoring, and reporting. | Automation project; see the repository for workflow configuration. |
 
-The storefront and restaurant links are demonstrations, not live purchase services.
+### Prototype
+
+[**Handshake**](https://github.com/sudomarc/handshake) explores trusted-contact and device-pairing workflows, alongside advisory analysis of user-submitted messages. It is a prototype, not a caller-identity or cloned-voice detector; ordinary carrier-call audio and third-party call audio are not available to it.
+
+## Web projects
+
+| Project | Description |
+|---|---|
+| [**CARBONE**](https://github.com/sudomarc/carbone-site) · [Website](https://carbone.page.gd/) | Independent technology studio website and the entry point for project requests and collaborations. |
+| [**UCAO-UUCo**](https://github.com/sudomarc/ucao-web) | Institutional website for the Université Catholique de l’Afrique de l’Ouest – Unité Universitaire de Conakry. Editorial sources and content discrepancies are documented in the repository. |
+| [**Khassafan LE Mélangeur**](https://github.com/sudomarc/khassafan-vitrine) | Artist showcase website built with Vite, semantic HTML, vanilla JavaScript, and CSS-first motion. |
+| [**Interact Club Conakry**](https://github.com/sudomarc/Interact-Conakry) | Website presenting the club, its activities, and its community work. [Open website](https://interact-conakry.vercel.app/). |
+| [**CrazyCook**](https://github.com/sudomarc/CrazyCook) | Restaurant website template and front-end demonstration. Ordering and payment interactions are simulations, not real transactions. [Open demo](https://sudomarc.github.io/CrazyCook/). |
+
+Project descriptions distinguish active development, prototypes, and demonstrations from production-ready services. A repository, feature, or deployment configuration alone is not proof that a service is live or production-ready.
 
 ## Areas of work
 
-| Area | Practical focus |
+| Area | Focus |
 |---|---|
-| **AI and machine learning** | LLM application architecture, model internals, PyTorch experimentation, inference workflows |
-| **Systems and networking** | Linux tooling, network discovery, diagnostics, traffic and firewall administration on authorized systems |
-| **Software products** | Web interfaces, static websites, mobile prototypes, application architecture |
-| **Automation and developer tooling** | Python, GitHub Actions, CLI tools, repository workflows, testing |
-| **Engineering practice** | Technical documentation, scoped changes, security-conscious design, reproducible verification |
+| **AI and agent engineering** | LLM application architecture, model-provider integration, agent workflows, evaluation and orchestration |
+| **Systems and networking** | Linux tooling, terminal interfaces, network discovery, diagnostics, firewall and traffic administration on authorized systems |
+| **Software products** | Web applications, static websites, mobile applications, product architecture |
+| **Automation and developer tooling** | Python workflows, CLI tools, GitHub Actions, repository automation |
+| **Engineering practice** | Technical documentation, security-conscious design, testing, reproducible verification |
+
+## Technology toolkit
+
+**Languages:** Python · TypeScript · JavaScript · SQL · Bash · Rust
+
+**Web and mobile:** React · Next.js · React Native · Expo · HTML · CSS · Vite
+
+**Data and backend:** PostgreSQL · Supabase · SQLite
+
+**Systems and tooling:** Linux · GitHub Actions · Electron · CLI/TUI development
 
 ## Engineering principles
 
-- **Evidence over claims.** Separate implemented behavior from prototypes, experiments, plans, and unverified assumptions.
-- **Understand before building.** Clarify requirements, constraints, architecture, and failure modes before implementation.
-- **Security by design.** Treat inputs and external output as untrusted; keep permissions and secrets scoped.
-- **Verify the result.** Use relevant tests, runtime checks, and reviewable evidence instead of assuming that code works.
-- **Keep systems understandable.** Prefer explicit interfaces, focused changes, and documentation that records limitations.
+- **Evidence over claims.** Distinguish implemented behavior from prototypes, plans, and unverified assumptions.
+- **Understand before building.** Inspect requirements, architecture, constraints, and failure modes before implementation.
+- **Security by design.** Treat inputs and external output as untrusted; scope permissions and protect secrets.
+- **Verify the result.** Use relevant tests, runtime checks, and reviewable evidence.
+- **Keep systems understandable.** Prefer focused changes, explicit interfaces, and documentation that records limitations.
 
 ---
 
-<p align="center"><sub>Projects, experiments, and engineering notes: <a href="https://github.com/sudomarc">GitHub</a>.</sub></p>
+<div align="center">
+  <sub>For project requests and collaborations, use <a href="https://carbone.page.gd/">Carbone</a>. For technical discussions about a repository, use its GitHub issues or discussions.</sub>
+</div>
