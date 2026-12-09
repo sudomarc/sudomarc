@@ -11,7 +11,7 @@
 <p>My work focuses on understanding how systems behave, connecting technologies into useful tools, and validating what actually works.</p>
 <p><strong>Project requests and collaborations</strong></p>
 <p>I’m behind <a href="https://carbone.page.gd/">Carbone</a>. If you want a project built, improved, or managed, start there: Carbone is the entry point for project requests and the place where I organize and manage the work. Please use Carbone for project inquiries instead of opening a GitHub issue.</p>
-<p><a href="https://carbone.page.gd/">Submit a project request via Carbone</a> · <a href="https://myportfolio-weld-three-35.vercel.app/">Portfolio and project case studies</a></p>
+<p><a href="https://carbone.page.gd/">Submit a project request via Carbone</a> · </p>
 
 <p>
   <a href="#featured-projects">Featured projects</a> ·
@@ -27,8 +27,7 @@
 
 | Project | What it explores |
 |---|---|
-| [**LapisLLM**](https://github.com/sudomarc/LapisLLM) | An experimental language-model engineering project: tokenizer, Transformer components, training workflows, evaluation, checkpointing, and inference. |
-| [**CHAD**](https://github.com/sudomarc/CHAD) | An AI application/runtime project in the LapisLLM ecosystem, with conversation handling, model integration, persistence, and a CLI. |
+| [**CHAD**](https://github.com/sudomarc/CHAD) | An AI application/runtime project with conversation handling, model integration, persistence, and a CLI. |
 | [**NETWATCH**](https://github.com/sudomarc/NETWATCH) | Linux network visibility and authorized administration tooling, including discovery, diagnostics, traffic management, and structured exports. |
 | [**Vibe Coding Instructions**](https://github.com/sudomarc/vibe-coding-instructions) | A repository-native engineering workflow for planning, implementation, security review, testing, and evidence-based verification. |
 | [**Thread Bot**](https://github.com/sudomarc/thread-bot) | An automated, source-grounded content workflow with deduplication, quality checks, scheduled runs, and reporting. |
@@ -42,7 +41,6 @@ These projects have different levels of maturity. Research experiments, prototyp
 | Project | Public site | Source |
 |---|---|---|
 | **Carbone** — project requests and management | [Submit a project request](https://carbone.page.gd/) | — |
-| **Sudomarc portfolio** | [Open site](https://myportfolio-weld-three-35.vercel.app/) | [myportfolio](https://github.com/sudomarc/myportfolio) |
 | **Interact Club Conakry** | [Open site](https://interact-conakry.vercel.app/) | [Interact-Conakry](https://github.com/sudomarc/Interact-Conakry) |
 | **CrazyCook** — restaurant template demo | [Open demo](https://sudomarc.github.io/CrazyCook/) | [CrazyCook](https://github.com/sudomarc/CrazyCook) |
 | **Carbone Notes** — editorial blog | [Read the blog](https://sudomarc.github.io/carbone-blog/) | [carbone-blog](https://github.com/sudomarc/carbone-blog) |
