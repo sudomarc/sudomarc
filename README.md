@@ -6,7 +6,7 @@
 
 I build software across AI agents, Linux systems, developer tooling, automation, and web/mobile products.
 
-[Project inquiries: Carbone](https://carbone.page.gd/) · [GitHub repositories](https://github.com/sudomarc?tab=repositories)
+[Personal portfolio](https://myportfolio-weld-three-35.vercel.app/) · [Project inquiries: Carbone](https://carbone.page.gd/) · [GitHub repositories](https://github.com/sudomarc?tab=repositories)
 
 </div>
 
